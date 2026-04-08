@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>App Ejercicios</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* Estilo general */
+QMainWindow {
+    background-color: #F5F3FA; /* lila muy claro */
+    font-family: &quot;Segoe UI&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif;
+    font-size: 22pt;
+    color: #5A3FA0; /* morado principal */
+}
+
+/* Barra de menú */
+QMenuBar {
+    background-color: #E6E1F5;
+    border: none;
+    padding: 8px;
+    font-size: 22pt;
+}
+
+QMenuBar::item {
+    background: transparent;
+    padding: 10px 16px;
+    margin: 3px;
+    border-radius: 8px;
+    color: #5A3FA0;
+}
+
+QMenuBar::item:selected {
+    background-color: #D1C9F0;
+}
+
+QMenuBar::item:pressed {
+    background-color: #BBAEEA;
+}
+
+/* Menús desplegables */
+QMenu {
+    background-color: #FFFFFF;
+    border: 1px solid #D6CFF2;
+    padding: 8px;
+    font-size: 22pt;
+    color: #5A3FA0;
+}
+
+QMenu::item {
+    padding: 12px 22px;
+    border-radius: 8px;
+    color: #5A3FA0;
+}
+
+QMenu::item:selected {
+    background-color: #EAE6FB;
+}
+
+QMenu::item:disabled {
+    color: #B8AEE0;
+}
+
+/* Separadores */
+QMenu::separator {
+    height: 1px;
+    background: #D6CFF2;
+    margin: 8px 12px;
+}
+
+/* Acciones */
+QAction {
+    font-size: 22pt;
+    color: #5A3FA0;
+}
+
+/* Iconos */
+QMenu::icon {
+    padding-left: 8px;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>83</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuEjercicios">
+    <property name="title">
+     <string>Ejercicios</string>
+    </property>
+    <addaction name="actionCalculadora"/>
+    <addaction name="separator"/>
+    <addaction name="actionSalir"/>
+   </widget>
+   <addaction name="menuEjercicios"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionCalculadora">
+   <property name="text">
+    <string>Calculadora</string>
+   </property>
+  </action>
+  <action name="actionSalir">
+   <property name="text">
+    <string>Salir</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

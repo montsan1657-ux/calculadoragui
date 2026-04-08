@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>506</width>
+    <height>409</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Calculadora</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QDialog {
+    background-color: #f6f3fb;
+    font-family: &quot;Segoe UI&quot;, &quot;Roboto&quot;, sans-serif;
+    font-size: 14px;
+}
+
+/* Labels */
+QLabel {
+    color: #3c3550;
+    font-weight: 500;
+}
+QLabel#label_resultado{
+	color: #3c3550;
+	font-size: 48pt;
+    font-weight: 500;
+}
+
+/* Campos de texto */
+QLineEdit {
+    background-color: #ffffff;
+    border: 1px solid #d6cfee;
+    border-radius: 8px;
+    padding: 6px 10px;
+    color: #2f2a3a;
+}
+
+QLineEdit:focus {
+    border: 1px solid #9b7bff;
+    background-color: #ffffff;
+}
+
+/* Botones principales */
+QPushButton {
+    background-color: #9b7bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #b59cff;
+}
+
+QPushButton:pressed {
+    background-color: #7f63d9;
+}
+
+/* Botón secundario (opcional, asignar objectName=&quot;secondaryButton&quot;) */
+QPushButton#secondaryButton {
+    background-color: #ebe7f7;
+    color: #5a4e7c;
+}
+
+QPushButton#secondaryButton:hover {
+    background-color: #ddd6f4;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout_2">
+   <item>
+    <layout class="QVBoxLayout" name="verticalLayout">
+     <item>
+      <layout class="QGridLayout" name="gridLayout">
+       <item row="0" column="0">
+        <widget class="QLabel" name="label_2">
+         <property name="text">
+          <string>Número 1</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QLineEdit" name="edit_numero1"/>
+       </item>
+       <item row="1" column="0">
+        <widget class="QLabel" name="label">
+         <property name="text">
+          <string>Número 2</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QLineEdit" name="edit_numero2"/>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <widget class="QPushButton" name="boton_sumar">
+       <property name="text">
+        <string>sumar</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="label_resultado">
+       <property name="font">
+        <font>
+         <pointsize>48</pointsize>
+         <weight>62</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="text">
+        <string>0</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
